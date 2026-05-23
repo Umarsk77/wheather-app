@@ -84,7 +84,9 @@ padding-right:45px    ;
 /* SECTION : WEATHER INFO */
 
 .weather-info{
-   
+   display: flex;
+   flex-direction: column;
+   gap: 25px;
 }
 
 .location-date-conatainer{
@@ -99,4 +101,30 @@ padding-right:45px    ;
     display: flex;
     align-items: center ;
     gap: 6px;
+}
+.wheather-summery-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wheather-summery-image{
+width: 120px;
+height: 120px;
+}
+
+.wheather-summery-info{
+    text-align: end;
+}
+.wheather-condition-container{
+    display: flex;
+    justify-content: space-between;
+}
+.condition-item{
+    
+    display: flex;
+    gap: 6px;
+}
+.condition-item span{
+    font-size: 30px;
 }
